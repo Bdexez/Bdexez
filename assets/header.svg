@@ -1,81 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
-  <title id="title">Bdex · AI Engineering, Machine Learning, and Systems Programming</title>
-  <desc id="desc">A blue mesh folds from a wide field of signals into a narrow band and opens out again.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 0 1200 276" role="img" aria-labelledby="name description" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title id="name">Bdex · Artificial Intelligence, Systems Engineering, and Software Development</title>
+  <desc id="description">Three layers of a computational grid share a small set of connected nodes.</desc>
   <defs>
-    <linearGradient id="ink">
-      <stop stop-color="#0d1117"/><stop offset="1" stop-color="#0b182a"/>
+    <linearGradient id="background">
+      <stop stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0c192a"/>
     </linearGradient>
-    <linearGradient id="wire" gradientUnits="userSpaceOnUse" x1="505" x2="1050">
-      <stop stop-color="#58a6ff" stop-opacity="0"/><stop offset=".29" stop-color="#3893ff"/>
-      <stop offset=".56" stop-color="#91d2ff"/><stop offset=".81" stop-color="#428eff"/><stop offset="1" stop-color="#86c3ff"/>
+    <linearGradient id="surface" x2="1" y2=".6">
+      <stop stop-color="#102c50"/>
+      <stop offset="1" stop-color="#2160a6"/>
     </linearGradient>
-    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
-      <circle cx="12.5" cy="12.5" r=".95" fill="#6999c6" opacity=".34"/>
+    <linearGradient id="edge">
+      <stop stop-color="#3989de"/>
+      <stop offset=".6" stop-color="#9ad6ff"/>
+      <stop offset="1" stop-color="#428feb"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#6ba6dd" fill-opacity=".29"/>
     </pattern>
-    <clipPath id="frame"><rect width="1000" height="250" rx="16"/></clipPath>
+    <g id="plane">
+      <path d="M-176 0 0-64 176 0 0 64Z" fill="url(#surface)" fill-opacity=".65" stroke="url(#edge)" stroke-width="1.8"/>
+      <path d="M-154-8 22 56M-132-16 44 48M-110-24 66 40M-88-32 88 32M-66-40 110 24M-44-48 132 16M-22-56 154 8M-154 8 22-56M-132 16 44-48M-110 24 66-40M-88 32 88-32M-66 40 110-24M-44 48 132-16M-22 56 154-8" stroke="#79c0ff" stroke-opacity=".5" stroke-width="1.1"/>
+    </g>
+    <path id="tile" d="M-19 0 0-7 19 0 0 7Z"/>
+    <g id="node">
+      <circle r="8" fill="#58a6ff" opacity=".24"/>
+      <circle r="4" fill="#d0edff" stroke="#65acff" stroke-width="1.5"/>
+    </g>
   </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1000" height="250" fill="url(#ink)"/>
-    <path fill="url(#grid)" d="M525 0h475v250H525z"/>
-    <g fill="none" stroke="url(#wire)" stroke-width="1.15" stroke-opacity=".84">
-    <path d="M485 280C666 260 675 -94 813 74 927 213 960 287 1124 -34"/>
-    <path d="M485.1 279.8C665.9 260 675 -93.4 813 74.1 927 212.8 959.9 286.7 1124 -33.9"/>
-    <path d="M485.5 279.4C665.5 259.8 674.9 -91.5 813 74.6 926.9 212 959.8 285.6 1124 -33.6"/>
-    <path d="M486 278.6C664.8 259.6 674.8 -88.5 812.9 75.3 926.7 210.9 959.5 283.9 1124 -33"/>
-    <path d="M486.8 277.6C663.9 259.3 674.7 -84.3 812.8 76.3 926.4 209.2 959.1 281.5 1124 -32.2"/>
-    <path d="M487.9 276.2C662.8 258.9 674.5 -78.9 812.7 77.5 926.1 207.1 958.6 278.5 1124 -31.2"/>
-    <path d="M489.1 274.6C661.4 258.4 674.3 -72.3 812.6 79 925.7 204.6 957.9 274.8 1124 -30"/>
-    <path d="M490.5 272.6C659.7 257.8 674.1 -64.7 812.4 80.8 925.2 201.6 957.2 270.6 1124 -28.6"/>
-    <path d="M492.2 270.5C657.9 257.1 673.9 -56 812.2 82.8 924.7 198.2 956.4 265.7 1124 -27"/>
-    <path d="M494 268C655.8 256.4 673.6 -46.3 812 85 924.1 194.4 955.4 260.3 1124 -25.3"/>
-    <path d="M496 265.4C653.6 255.6 673.2 -35.7 811.8 87.5 923.5 190.3 954.4 254.3 1124 -23.3"/>
-    <path d="M498.1 262.5C651.1 254.7 672.9 -24.2 811.6 90.1 922.8 185.8 953.3 247.9 1124 -21.2"/>
-    <path d="M500.5 259.4C648.5 253.8 672.5 -12 811.4 93 922.1 181.1 952.2 241 1124 -19"/>
-    <path d="M502.9 256.1C645.7 252.8 672.1 1 811.1 96 921.3 176 950.9 233.8 1124 -16.6"/>
-    <path d="M505.5 252.7C642.8 251.8 671.7 14.7 810.8 99.1 920.4 170.7 949.6 226.1 1124 -14.1"/>
-    <path d="M508.1 249.1C639.8 250.7 671.3 28.8 810.5 102.4 919.6 165.2 948.3 218.2 1124 -11.5"/>
-    <path d="M510.9 245.5C636.6 249.6 670.9 43.5 810.2 105.8 918.7 159.4 946.9 210 1124 -8.8"/>
-    <path d="M513.7 241.7C633.4 248.5 670.4 58.5 809.9 109.3 917.8 153.6 945.4 201.5 1124 -6"/>
-    <path d="M516.6 237.8C630.1 247.3 669.9 73.9 809.6 112.8 916.9 147.6 944 192.9 1124 -3.2"/>
-    <path d="M519.6 233.9C626.8 246.2 669.5 89.4 809.3 116.4 915.9 141.6 942.5 184.2 1124 -0.4"/>
-    <path d="M522.5 230C623.5 245 669 105 809 120 915 135.5 941 175.5 1124 2.5"/>
-    <path d="M525.4 226.1C620.2 243.8 668.5 120.6 808.7 123.6 914.1 129.4 939.5 166.8 1124 5.4"/>
-    <path d="M528.4 222.2C616.9 242.7 668.1 136.1 808.4 127.2 913.1 123.4 938 158.1 1124 8.2"/>
-    <path d="M531.3 218.3C613.6 241.5 667.6 151.5 808.1 130.7 912.2 117.4 936.6 149.5 1124 11"/>
-    <path d="M534.1 214.5C610.4 240.4 667.1 166.5 807.8 134.2 911.3 111.6 935.1 141 1124 13.8"/>
-    <path d="M536.9 210.9C607.2 239.3 666.7 181.2 807.5 137.6 910.4 105.8 933.7 132.8 1124 16.5"/>
-    <path d="M539.5 207.3C604.2 238.2 666.3 195.3 807.2 140.9 909.6 100.3 932.4 124.9 1124 19.1"/>
-    <path d="M542.1 203.9C601.3 237.2 665.9 209 806.9 144 908.7 95 931.1 117.2 1124 21.6"/>
-    <path d="M544.5 200.6C598.5 236.2 665.5 222 806.6 147 907.9 89.9 929.8 110 1124 24"/>
-    <path d="M546.9 197.5C595.9 235.3 665.1 234.2 806.4 149.9 907.2 85.2 928.7 103.1 1124 26.2"/>
-    <path d="M549 194.6C593.4 234.4 664.8 245.7 806.2 152.5 906.5 80.7 927.6 96.7 1124 28.3"/>
-    <path d="M551 192C591.2 233.6 664.4 256.3 806 155 905.9 76.6 926.6 90.7 1124 30.3"/>
-    <path d="M552.8 189.5C589.1 232.9 664.1 266 805.8 157.2 905.3 72.8 925.6 85.3 1124 32"/>
-    <path d="M554.5 187.4C587.3 232.2 663.9 274.7 805.6 159.2 904.8 69.4 924.8 80.4 1124 33.6"/>
-    <path d="M555.9 185.4C585.6 231.6 663.7 282.3 805.4 161 904.3 66.4 924.1 76.2 1124 35"/>
-    <path d="M557.1 183.8C584.2 231.1 663.5 288.9 805.3 162.5 903.9 63.9 923.4 72.5 1124 36.2"/>
-    <path d="M558.2 182.4C583.1 230.7 663.3 294.3 805.2 163.7 903.6 61.8 922.9 69.5 1124 37.2"/>
-    <path d="M559 181.4C582.2 230.4 663.2 298.5 805.1 164.7 903.3 60.1 922.5 67.1 1124 38"/>
-    <path d="M559.5 180.6C581.5 230.2 663.1 301.5 805 165.4 903.1 59 922.2 65.4 1124 38.6"/>
-    <path d="M559.9 180.2C581.1 230 663 303.4 805 165.9 903 58.2 922.1 64.3 1124 38.9"/>
-    <path d="M560 180C581 230 663 304 805 166 903 58 922 64 1124 39"/>
+  <rect width="1200" height="276" rx="18" fill="url(#background)"/>
+  <path d="M744 10h446v256H744Z" fill="url(#grid)"/>
+  <g transform="translate(960 138)">
+    <path d="M-176-54V54M176-54V54M0-118V118" stroke="#689bd1" stroke-dasharray="3 5" opacity=".55"/>
+    <use xlink:href="#plane" y="54" opacity=".62"/>
+    <use xlink:href="#plane" opacity=".8"/>
+    <use xlink:href="#plane" y="-54"/>
+    <g fill="#59a9ff">
+      <use xlink:href="#tile" x="-66" y="-70"/>
+      <use xlink:href="#tile" x="-44" y="-62" opacity=".45"/>
+      <use xlink:href="#tile" x="22" y="-86" opacity=".68"/>
+      <use xlink:href="#tile" x="66" y="-54"/>
+      <use xlink:href="#tile" y="-30" opacity=".6"/>
+      <use xlink:href="#tile" x="-88" y="24"/>
+      <use xlink:href="#tile" x="22" y="32" opacity=".8"/>
+      <use xlink:href="#tile" x="44" y="78"/>
     </g>
-    <path d="M506.8 275.8L562.9 186.4M526.8 268.5L566.5 192.9M545.4 258.5L570.7 199.4M562.6 246.1L575.6 205.9M578.5 231.8L581.1 212.2M593.2 215.8L587.2 218.3M606.9 198.5L593.9 224M619.8 180.4L601.3 229.3M631.9 161.7L609.3 233.9M643.4 143L617.9 237.9M654.5 124.4L627.2 241.2M665.1 106.5L637.1 243.5M675.6 89.6L647.7 244.9M685.9 74L658.8 245.2M696.3 60.1L670.6 244.3M706.9 48.3L683 242.1M717.7 39L696.1 238.5M729 32.5L709.8 233.4M740.8 29.2L724.1 226.8M753.4 29.5L739 218.4M766.7 33.8L754.6 208.3M781 42.4L770.8 196.2M796.4 55.7L787.6 182.2M813 74L805 166M826.8 91L816.9 153.1M839.9 107.2L828 141.3M852.4 122.4L838.6 130.6M864.2 136.6L848.6 120.8M875.6 149.4L858.3 112M886.6 160.9L867.8 104.1M897.3 170.8L877.1 97M907.9 179.1L886.4 90.6M918.3 185.6L895.7 84.9M928.6 190L905.3 79.9M939.1 192.4L915.2 75.4M949.8 192.5L925.5 71.4M960.6 190.2L936.4 67.8M971.9 185.4L947.9 64.6M983.6 177.9L960.1 61.7M995.8 167.6L973.3 59M1008.7 154.3L987.5 56.6M1022.2 137.8L1002.7 54.2M1036.6 118.2L1019.2 51.9M1051.9 95.1L1037 49.6M1068.2 68.5L1056.3 47.2M1085.6 38.2L1077.2 44.7M1104.2 4.1L1099.7 42" fill="none" stroke="url(#wire)" stroke-opacity=".45"/>
-    <g fill="#ccedff" stroke="#1b65b7" stroke-width="1.4">
-    <circle cx="675.6" cy="89.6" r="3.3"/>
-    <circle cx="726.2" cy="61.9" r="3.3"/>
-    <circle cx="652.2" cy="169.6" r="3.3"/>
-    <circle cx="806.2" cy="152.5" r="3.3"/>
-    <circle cx="683.0" cy="242.1" r="3.3"/>
-    <circle cx="884.9" cy="125.3" r="3.3"/>
-    <circle cx="907.9" cy="179.1" r="3.3"/>
-    <circle cx="966.2" cy="156.6" r="3.3"/>
-    <circle cx="1004.2" cy="60.4" r="3.3"/>
-    </g>
+    <path d="M-110-46-44-70 44-38 110-62M-110-46V8L0 48 110 8V-62M44-38V16L0 32V102M-110 8V62L0 102 110 62V8" fill="none" stroke="#98d2ff" stroke-width="1.8" stroke-linejoin="round"/>
+    <use xlink:href="#node" x="-110" y="-46"/>
+    <use xlink:href="#node" x="-44" y="-70"/>
+    <use xlink:href="#node" x="44" y="-38"/>
+    <use xlink:href="#node" x="110" y="-62"/>
+    <use xlink:href="#node" x="-110" y="8"/>
+    <use xlink:href="#node" x="110" y="8"/>
+    <use xlink:href="#node" x="44" y="16"/>
+    <use xlink:href="#node" y="48"/>
+    <use xlink:href="#node" y="102"/>
   </g>
   <g font-family="Arial, Helvetica, Liberation Sans, sans-serif">
-    <text x="44" y="115" font-weight="700" font-size="94" letter-spacing="-5" fill="#f0f6fc">Bdex</text>
-    <text x="49" y="167" font-size="29" font-weight="bold" letter-spacing="-.8" fill="#86c6ff">AI Engineering · Machine Learning</text>
-    <text x="49" y="204" font-size="29" letter-spacing="-.6" fill="#cad7e5">Systems Programming</text>
+    <text x="50" y="119" font-size="110" font-weight="700" letter-spacing="-5" fill="#f0f6fc">Bdex</text>
+    <text x="56" y="181" font-size="39" font-weight="700" letter-spacing="-1" fill="#79c0ff">Artificial Intelligence</text>
+    <text x="56" y="229" font-size="35" letter-spacing="-.7" fill="#d2deeb">Systems Engineering · Software Development</text>
   </g>
 </svg>
