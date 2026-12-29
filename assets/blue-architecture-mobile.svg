@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="326" viewBox="0 0 380 326" role="img" aria-labelledby="title desc">
+  <title id="title">BLUE · Three-input training configuration</title>
+  <desc id="desc">The decoder reads shared image and time series latents along with text embeddings to predict tokens, classes, and future values.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 7 3.5 0 7Z" fill="#87c5ff"/>
+    </marker>
+  </defs>
+  <rect width="380" height="326" rx="12" fill="#0d131e"/>
+  <g stroke="#394a60" fill="#172231">
+    <rect x="12" y="15" width="114" height="54" rx="7"/>
+    <rect x="133" y="15" width="114" height="54" rx="7"/>
+    <rect x="254" y="15" width="114" height="54" rx="7"/>
+    <rect x="12" y="92" width="235" height="35" rx="7"/>
+    <rect x="12" y="151" width="356" height="101" rx="8" fill="#132b47" stroke="#58a6ff"/>
+    <rect x="12" y="274" width="108" height="38" rx="7"/>
+    <rect x="126" y="274" width="128" height="38" rx="7"/>
+    <rect x="260" y="274" width="108" height="38" rx="7"/>
+  </g>
+  <g fill="none" stroke="#87c5ff" stroke-width="1.6" marker-end="url(#arrow)">
+    <path d="M69 69V90"/><path d="M190 69V90"/>
+    <path d="M130 127V149"/><path d="M311 69V149"/>
+    <path d="M66 252V272"/><path d="M190 252V272"/><path d="M314 252V272"/>
+  </g>
+  <g text-anchor="middle" fill="#eef5fc" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="17">
+    <text x="69" y="38">Image<tspan x="69" y="57">encoder</tspan></text>
+    <text x="190" y="38">Series<tspan x="190" y="57">encoder</tspan></text>
+    <text x="311" y="38">Text<tspan x="311" y="57">embeddings</tspan></text>
+    <text x="130" y="115">Shared latents</text>
+    <text x="190" y="179" fill="#9ad0ff" font-weight="bold" font-size="20">Hybrid decoder</text>
+    <text x="190" y="208">Self-attention · Causal convolution</text>
+    <text x="190" y="231">Cross-attention · Mixture of experts</text>
+    <text x="66" y="299">Next token</text>
+    <text x="190" y="299">Classification</text>
+    <text x="314" y="299">Forecast</text>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="362" viewBox="0 0 900 362" role="img" aria-labelledby="title desc">
+  <title id="title">BLUE · Three-input training configuration</title>
+  <desc id="desc">Image and time series encoders feed a shared latent resampler. Each decoder block uses cross-attention to read them while processing text embeddings. Task heads predict tokens, classes, and future values.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 7 3.5 0 7Z" fill="#87c5ff"/>
+    </marker>
+    <linearGradient id="core" x2=".8" y2="1">
+      <stop stop-color="#132f51"/><stop offset="1" stop-color="#101e33"/>
+    </linearGradient>
+    <pattern id="latent" width="17" height="14" patternUnits="userSpaceOnUse" x="346" y="48">
+      <rect x="2" y="2" width="12" height="9" rx="2" fill="#75bbff"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="362" rx="15" fill="#0d131e"/>
+  <g stroke="#394a60" stroke-width="1.6" fill="#172231">
+    <rect x="24" y="24" width="240" height="59" rx="10"/>
+    <rect x="24" y="98" width="240" height="59" rx="10"/>
+    <rect x="24" y="172" width="240" height="59" rx="10"/>
+    <rect x="318" y="24" width="192" height="133" rx="10"/>
+    <rect x="564" y="24" width="312" height="207" rx="12" fill="url(#core)" stroke="#58a6ff"/>
+    <rect x="24" y="283" width="264" height="55" rx="10"/>
+    <rect x="318" y="283" width="264" height="55" rx="10"/>
+    <rect x="612" y="283" width="264" height="55" rx="10"/>
+  </g>
+  <g fill="none" stroke="#77baff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M264 54h17q10 0 10 10v53q0 10-10 10h-17"/>
+    <path d="M291 90H315" marker-end="url(#arrow)"/>
+    <path d="M510 90H561" marker-end="url(#arrow)"/>
+    <path d="M264 202H561" marker-end="url(#arrow)"/>
+    <path d="M720 231v25H166q-10 0-10 10v14" marker-end="url(#arrow)"/>
+    <path d="M450 256v24" marker-end="url(#arrow)"/>
+    <path d="M720 256h14q10 0 10 10v14" marker-end="url(#arrow)"/>
+    <rect x="40" y="42" width="27" height="23" rx="4"/>
+    <path d="m41 61 8-8 5 5 4-4 8 8M39 128h6l5-12 6 22 6-14 3 4h5M42 198v-6h22v6m-11-6v20m-6 0h12"/>
+    <circle cx="60" cy="48" r="1.6" fill="#77baff"/>
+  </g>
+  <rect x="346" y="48" width="136" height="56" fill="url(#latent)"/>
+  <g fill="#eef5fc" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="25" text-anchor="middle">
+    <g text-anchor="start">
+      <text x="82" y="62">Image encoder</text>
+      <text x="82" y="136">Series encoder</text>
+      <text x="82" y="210">Text tokens</text>
+    </g>
+    <text x="414" y="137" font-size="23">Shared latents</text>
+    <text x="414" y="189" fill="#a4cffa" font-size="23">Embeddings</text>
+    <text x="720" y="63" font-size="28" font-weight="bold" fill="#9ad0ff">Hybrid decoder</text>
+    <path d="M589 80h262" stroke="#325984"/>
+    <text x="720" y="112">Self-attention</text>
+    <text x="720" y="144">Causal convolution</text>
+    <text x="720" y="176">Cross-attention</text>
+    <text x="720" y="208">Mixture of experts</text>
+    <text x="156" y="319">Next token</text>
+    <text x="450" y="319">Classification</text>
+    <text x="744" y="319">Forecast</text>
+  </g>
+</svg>
